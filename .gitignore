@@ -12,3 +12,4 @@ __pycache__/
 # Local editor and notebook backups
 .vscode/
 notebook/*_backup_*.ipynb
+results/gemini_results_backup.json
