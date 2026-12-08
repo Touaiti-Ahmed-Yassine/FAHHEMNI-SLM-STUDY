@@ -13,3 +13,7 @@ __pycache__/
 .vscode/
 notebook/*_backup_*.ipynb
 results/gemini_results_backup.json
+
+# Notebook correction backups
+fix_notebook_comparison.py
+notebook/*_before_gemini_fix_*.ipynb
