@@ -1,0 +1,59 @@
+[
+  {
+    "id": "Q01",
+    "category": "programming",
+    "question": "Qu'est-ce qu'une variable en programmation ?",
+    "reference_answer": "Une variable est un espace nommé permettant de stocker une valeur qu'un programme peut utiliser et éventuellement modifier.",
+    "source": "https://docs.python.org/3/tutorial/introduction.html",
+    "prediction": "En programmation, une **variable** est un espace de stockage nommé, situé dans la mémoire vive (RAM) de l'ordinateur, qui permet de conserver une valeur pouvant être lue ou modifiée au cours de l'exécution d'un programme.\n\nPour simplifier, on peut l'imaginer comme une boîte étiquetée dans laquelle on range une donnée.\n\nUne variable est généralement définie par quatre éléments :\n1. **Son nom (ou identifiant) :** permet d'y faire référence dans le code.\n2. **Sa valeur :** la donnée qu'elle contient.\n3. **Son type :** la nature de la donnée (par exemple : un entier, un nombre décimal, une chaîne de caractères, un booléen).\n4. **Son adresse mémoire :** l'emplacement physique exact dans la RAM.\n\n---\n\n### Exemple simple (en Python) :\n\n```python\n# Déclaration et affectation d'une variable\nage = 20\n\n# Lecture de la variable\nprint(age)  # Affiche 20\n\n# Modification de la valeur\nage = age + 1\nprint(age)  # Affiche 21\n```\n\nDans cet exemple :\n* `age` est le nom de la variable.\n* Sa valeur initiale est `20`, puis elle devient `21`.\n* Son type est un entier (`int`).\n* L'opérateur `=` s'appelle l'**affectation** (il met la valeur dans la variable).",
+    "latency_seconds": 68.75,
+    "model": "gemini-3.8-flash",
+    "status": "success"
+  },
+  {
+    "id": "Q02",
+    "category": "programming",
+    "question": "Qu'est-ce qu'une fonction en programmation ?",
+    "reference_answer": "Une fonction est un bloc de code réutilisable qui réalise une tâche précise. Elle peut recevoir des paramètres et retourner un résultat.",
+    "source": "https://docs.python.org/3/tutorial/controlflow.html",
+    "prediction": "",
+    "latency_seconds": 2.528,
+    "model": "gemini-3.8-flash",
+    "status": "error",
+    "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  },
+  {
+    "id": "Q03",
+    "category": "programming",
+    "question": "Quelle est la différence entre une boucle for et une boucle while en Python ?",
+    "reference_answer": "Une boucle for parcourt généralement une séquence ou un ensemble d'éléments. Une boucle while répète des instructions tant qu'une condition reste vraie.",
+    "source": "https://docs.python.org/3/tutorial/controlflow.html",
+    "prediction": "En Python, la différence principale réside dans la manière dont la fin de la boucle est déterminée :\n\n*   **La boucle `for`** est une boucle d'**itération définie**. On l'utilise lorsqu'on connaît à l'avance le nombre de répétitions ou que l'on souhaite parcourir tous les éléments d'un objet itérable (comme une liste, une chaîne de caractères ou un intervalle `range`).\n*   **La boucle `while`** est une boucle **conditionnelle indéfinie**. Elle s'exécute tant qu'une condition logique (booléenne) reste vraie (`True`). On l'utilise principalement lorsqu'on ne sait pas à l'avance combien de fois le code devra être répété.\n\n---\n\n### Exemples simples\n\n**1. Exemple avec `for` (on parcourt une liste connue) :**\n```python\n# Affiche chaque prénom de la liste\netudiants = [\"Alice\", \"Bob\", \"Charlie\"]\nfor nom in etudiants:\n    print(nom)\n```\n\n**2. Exemple avec `while` (l'arrêt dépend d'un état) :**\n```python\n# Répète tant que le mot de passe n'est pas correct\nmot_de_passe = \"\"\nwhile mot_de_passe != \"secret\":\n    mot_de_passe = input(\"Entrez le mot de passe : \")\n\nprint(\"Accès autorisé !\")\n```\n\n> **Attention technique :** Avec une boucle `while`, il faut toujours s'assurer que la condition deviendra fausse à un moment donné, sinon vous risquez de créer une **boucle infinie**.",
+    "latency_seconds": 57.403,
+    "model": "gemini-3.8-flash",
+    "status": "success"
+  },
+  {
+    "id": "Q04",
+    "category": "programming",
+    "question": "Quelle est la différence entre une liste et un tuple en Python ?",
+    "reference_answer": "Une liste est modifiable après sa création, tandis qu'un tuple est immuable : ses éléments ne peuvent pas être modifiés individuellement.",
+    "source": "https://docs.python.org/3/tutorial/datastructures.html",
+    "prediction": "En Python, la différence principale entre une liste et un tuple repose sur la **mutabilité** :\n\n1. **La mutabilité :**\n   * **Liste :** C'est un objet **mutable** (modifiable). On peut ajouter, supprimer ou modifier ses éléments après sa création.\n   * **Tuple :** C'est un objet **immutable** (non modifiable). Une fois créé, sa taille et ses éléments ne peuvent plus être changés.\n\n2. **La syntaxe :**\n   * Les listes s'écrivent avec des **crochets** `[ ]`.\n   * Les tuples s'écrivent généralement avec des **parenthèses** `( )`.\n\n3. **Les performances et l'usage :**\n   * Les tuples sont plus légers en mémoire et légèrement plus rapides à exécuter que les listes.\n   * Grâce à leur immutabilité, les tuples peuvent servir de **clés dans un dictionnaire**, ce qui est impossible avec une liste.\n\n---\n\n### Exemple simple :\n\n```python\n# --- LISTE (modifiable) ---\nma_liste = [1, 2, 3]\nma_liste[0] = 99        # Valide : la liste devient [99, 2, 3]\nma_liste.append(4)      # Valide : on ajoute un élément\n\n# --- TUPLE (figé) ---\nmon_tuple = (1, 2, 3)\nmon_tuple[0] = 99       # ERREUR : TypeError (un tuple ne peut pas être modifié)\n```\n\n**En résumé :** Utilisez une **liste** pour une collection de données homogènes qui doit évoluer, et un **tuple** pour des données constantes (comme des coordonnées géographiques `(x, y)` ou des enregistrements figés).",
+    "latency_seconds": 84.852,
+    "model": "gemini-3.8-flash",
+    "status": "success"
+  },
+  {
+    "id": "Q05",
+    "category": "databases",
+    "question": "Qu'est-ce qu'une base de données relationnelle ?",
+    "reference_answer": "C'est une base de données qui organise les informations dans des tables composées de lignes et de colonnes, avec des relations entre les tables.",
+    "source": "https://www.postgresql.org/docs/current/tutorial.html",
+    "prediction": "",
+    "latency_seconds": 0.781,
+    "model": "gemini-3.8-flash",
+    "status": "error",
+    "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  }
+]

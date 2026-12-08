@@ -1,0 +1,10 @@
+{
+  "model": "gemini-3.8-flash",
+  "experiment": "gemini_reference",
+  "total_questions": 5,
+  "successful_questions": 3,
+  "failed_questions": 2,
+  "average_latency_seconds": 70.335,
+  "memory_usage_mb": null,
+  "memory_note": "Not measurable locally because Gemini runs on Google's servers."
+}
