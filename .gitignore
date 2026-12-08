@@ -8,3 +8,7 @@ __pycache__/
 *.litertlm
 *.safetensors
 *.bin
+
+# Local editor and notebook backups
+.vscode/
+notebook/*_backup_*.ipynb
