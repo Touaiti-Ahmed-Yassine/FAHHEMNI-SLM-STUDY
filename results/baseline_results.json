@@ -1,0 +1,202 @@
+[
+  {
+    "id": "Q01",
+    "category": "programming",
+    "question": "Qu'est-ce qu'une variable en programmation ?",
+    "reference_answer": "Une variable est un espace nommé permettant de stocker une valeur qu'un programme peut utiliser et éventuellement modifier.",
+    "source": "https://docs.python.org/3/tutorial/introduction.html",
+    "prediction": "Une **variable** en programmation est une **variable de stockage** qui permet d'**enregistrer des données** dans un **espace de données** ou un **espace de mémoire**. Elle permet de **stocker des informations** et d'**utiliser ces informations** dans d'autres étapes ou fonctions.\n\nExemple :  \nDans Python, une variable peut être définie comme `x = 5`, ce qui permet de stocker le nombre 5 dans une variable `x`. Une variable est donc un **objet** qui permet de stocker et d'accesser des données.",
+    "latency_seconds": 7.674,
+    "peak_gpu_memory_mb": 1169.29
+  },
+  {
+    "id": "Q02",
+    "category": "programming",
+    "question": "Qu'est-ce qu'une fonction en programmation ?",
+    "reference_answer": "Une fonction est un bloc de code réutilisable qui réalise une tâche précise. Elle peut recevoir des paramètres et retourner un résultat.",
+    "source": "https://docs.python.org/3/tutorial/controlflow.html",
+    "prediction": "Une **fonction** en programmation est une **instruction ou une partie d'une programme** qui **répond à une demande ou une situation donnée**. Elle peut être appelée **\"routine\"** ou \"méthode\" et elle est souvent utilisée pour **réduire le code à un nombre réduit**.\n\n### Exemple de fonction :\n```python\ndef addition(n1, n2):\n    return n1 + n2\n```\n\n### Caractéristiques :\n- Elle **prend des paramètres** (inputs).\n- Elle **retourne un résultat**.\n- Elle **s'applique à une situation donnée**.\n\n### Utilisation :\nUne fonction permet de **réduire le code** et d'**organiser les",
+    "latency_seconds": 7.716,
+    "peak_gpu_memory_mb": 1174.38
+  },
+  {
+    "id": "Q03",
+    "category": "programming",
+    "question": "Quelle est la différence entre une boucle for et une boucle while en Python ?",
+    "reference_answer": "Une boucle for parcourt généralement une séquence ou un ensemble d'éléments. Une boucle while répète des instructions tant qu'une condition reste vraie.",
+    "source": "https://docs.python.org/3/tutorial/controlflow.html",
+    "prediction": "La différence entre une boucle `for` et une boucle `while` en Python est la suivante :\n\n### 1. **Boucle `for`** :\n- **Utilisation** : Idem pour les listes, les collections, les itérables.\n- **Principe** : On itère sur une **chaîne de caractères** (ou une liste, un dictionnaire, etc.) et on **prend un élément à la fois**.\n- **Exemple** :\n  ```python\n  for i in range(5):\n      print(i)\n  ```\n\n### 2. **Boucle `while`** :\n- **Utilisation** : Idem pour les itérables.\n- **Principe** :",
+    "latency_seconds": 7.565,
+    "peak_gpu_memory_mb": 1175.32
+  },
+  {
+    "id": "Q04",
+    "category": "programming",
+    "question": "Quelle est la différence entre une liste et un tuple en Python ?",
+    "reference_answer": "Une liste est modifiable après sa création, tandis qu'un tuple est immuable : ses éléments ne peuvent pas être modifiés individuellement.",
+    "source": "https://docs.python.org/3/tutorial/datastructures.html",
+    "prediction": "En Python, une **liste** et un **tuple** sont des **types de données** différents, mais ils permettent de stocker des **éléments** d'ordre et d'ordre. Voici leur différence principale :\n\n### 1. **Structure**\n- **Liste** : Une liste est un **tableau** ou une **collection** d'éléments, et les éléments sont **ordnés**.\n- **Tuple** : Un tuple est une **collection** d'éléments, mais les éléments sont **inutiles** (i.e., **non modifiables**).\n\n### 2. **Modifiable**\n- **Liste** : Les éléments peuvent être **ajoutés**, **supprimés**, ou **modifi",
+    "latency_seconds": 7.669,
+    "peak_gpu_memory_mb": 1174.85
+  },
+  {
+    "id": "Q05",
+    "category": "databases",
+    "question": "Qu'est-ce qu'une base de données relationnelle ?",
+    "reference_answer": "C'est une base de données qui organise les informations dans des tables composées de lignes et de colonnes, avec des relations entre les tables.",
+    "source": "https://www.postgresql.org/docs/current/tutorial.html",
+    "prediction": "Une **base de données relationnelle** est une structure de données qui permet de stocker des données structurées et organisées, souvent en utilisant des tables (ou des tables de données) pour organiser les données. Chaque table représente une relation entre des données, et les données sont organisées par des clés (ou des indices) pour faciliter l'accessibilité et la recherche.\n\n### Exemples courants :\n- **Base de données de gestion de projet** : table pour les projets, table pour les parties, table pour les membres.\n- **Base de données de stock de données** : table pour les données historiques, table pour les données actuelles, etc.\n\n### Caractéristiques :\n- **Structure** : des tables avec des",
+    "latency_seconds": 7.516,
+    "peak_gpu_memory_mb": 1174.5
+  },
+  {
+    "id": "Q06",
+    "category": "databases",
+    "question": "À quoi sert une clé primaire dans une base de données ?",
+    "reference_answer": "Une clé primaire identifie de manière unique chaque ligne d'une table. Ses valeurs doivent être uniques et non nulles.",
+    "source": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "prediction": "Une **clé primaire** est une **clé unique** qui identifie une **table** dans une **base de données**. Elle permet de **relier** une **entité** (ex. une personne, une entreprise, une facture) à une **relation** (ex. une relation entre une personne et une facture). Cela permet de **relier des données** dans une base de données, facilitant la **recherche** et l'**organisation** des données.",
+    "latency_seconds": 7.882,
+    "peak_gpu_memory_mb": 1166.76
+  },
+  {
+    "id": "Q07",
+    "category": "databases",
+    "question": "Qu'est-ce qu'une clé étrangère ?",
+    "reference_answer": "Une clé étrangère est une colonne ou un groupe de colonnes qui référence une clé d'une autre table et permet de maintenir l'intégrité référentielle.",
+    "source": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "prediction": "Une **clé étrangère** est une **clé de base** utilisée pour **s'authentifier** ou **s'authentifier** dans un système ou un logiciel. Elle est généralement associée à un **nom de serveur** ou à un **nom d'utilisateur**. Cela permet de **connecter** un utilisateur ou un système à un serveur distant.",
+    "latency_seconds": 6.773,
+    "peak_gpu_memory_mb": 1162.51
+  },
+  {
+    "id": "Q08",
+    "category": "databases",
+    "question": "À quoi sert une jointure SQL JOIN ?",
+    "reference_answer": "Une jointure permet de combiner des lignes provenant de plusieurs tables en fonction d'une condition de correspondance entre leurs colonnes.",
+    "source": "https://www.postgresql.org/docs/current/tutorial.html",
+    "prediction": "Une **jointure SQL JOIN** sert à **rapprocher des tableaux ou ensembles de données** pour **faire des relations entre des données**. Cela permet de **connecter des données** qui ont des **attributs communs** ou des **valeurs communes**.\n\n### Exemple concret :\nSi tu as deux tables :\n- `users` : contient des informations sur les utilisateurs (nom, email, date de naissance)\n- `orders` : contient des informations sur les commandes (numéro d'ordre, date, montant)\n\nUne **jointure** peut être utilisée pour :\n- Connexion entre les utilisateurs et les commandes (par exemple, si un utilisateur a plusieurs commandes)\n\n### Exemple",
+    "latency_seconds": 12.647,
+    "peak_gpu_memory_mb": 1174.38
+  },
+  {
+    "id": "Q09",
+    "category": "networks",
+    "question": "Qu'est-ce qu'une adresse IP ?",
+    "reference_answer": "Une adresse IP est une adresse numérique attribuée à une interface réseau pour identifier un équipement et permettre la communication sur un réseau utilisant le protocole IP.",
+    "source": "https://www.cloudflare.com/learning/network-layer/what-is-an-ip-address/",
+    "prediction": "Une **adresse IP** (ou **adresse ip**) est une **cheminée** ou **système de numérotation** utilisé pour identifier une **machine ou un appareil** dans le réseau informatique. Elle permet de **connecter** une machine à un réseau, et permet de **récupérer** des informations sur la machine ou l'appareil.\n\nUne adresse IP est généralement **formatée** comme `192.168.1.1`, et elle est **unique** pour chaque machine dans le réseau. Elle est utilisée pour **connecter** une machine à un réseau, et pour **récupérer** des informations sur la machine ou l'appareil.",
+    "latency_seconds": 13.537,
+    "peak_gpu_memory_mb": 1171.95
+  },
+  {
+    "id": "Q10",
+    "category": "networks",
+    "question": "Quel est le rôle du DNS ?",
+    "reference_answer": "Le DNS traduit les noms de domaine lisibles par les humains en informations réseau, notamment en adresses IP permettant de localiser les serveurs.",
+    "source": "https://www.icann.org/resources/pages/dns-2022-09-13-fr",
+    "prediction": "Le rôle du **DNS (Domain Name System)** est de **convertir les noms de domaine (comme `example.com`) en adresses IP (comme `192.0.2.1`)** pour permettre à Internet de se connecter à des ressources. Il permet également de **gérer les ressources de l'Internet** et de **protéger les ressources** contre les attaques.",
+    "latency_seconds": 8.3,
+    "peak_gpu_memory_mb": 1163.07
+  },
+  {
+    "id": "Q11",
+    "category": "networks",
+    "question": "Qu'est-ce que le protocole HTTP ?",
+    "reference_answer": "HTTP est un protocole de communication de la couche application qui permet aux clients et aux serveurs d'échanger des requêtes et des réponses sur le Web.",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+    "prediction": "Le protocole HTTP (Hypertext Transfer Protocol) est un protocole de communication entre les serveurs web et les clients (comme les navigateurs web). Il permet la transmission de données entre un serveur web et un client web, comme un navigateur ou un appareil mobile.\n\n### Principes clés :\n- **Protocole de base** : HTTP est un protocole de communication entre les serveurs web et les clients web.\n- **Récupération des données** : Les clients utilisent le protocole HTTP pour demander des données (ex. : une page web, une image, un fichier).\n- **Réservation des ressources** : Les serveurs web peuvent réservé des ressources (ex. : images, fich",
+    "latency_seconds": 13.797,
+    "peak_gpu_memory_mb": 1174.38
+  },
+  {
+    "id": "Q12",
+    "category": "networks",
+    "question": "Que signifie le code HTTP 404 ?",
+    "reference_answer": "Le code 404 Not Found indique que le serveur ne trouve pas la ressource demandée.",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404",
+    "prediction": "Le code HTTP 404 (Non trouvé) signifie que le serveur a trouvé le chemin de la page demandée mais ne l'a pas trouvée. Cela peut être causé par plusieurs raisons :\n\n- Une erreur de configuration du serveur.\n- Une erreur de saisie du chemin de dire ou du nom de la page.\n- Une modification du fichier ou du dossier.\n- Une erreur de configuration du serveur.\n\nSi vous avez des problèmes avec le site web, vérifiez les fichiers et les configurations du serveur pour résoudre ce problème.",
+    "latency_seconds": 5.408,
+    "peak_gpu_memory_mb": 1168.39
+  },
+  {
+    "id": "Q13",
+    "category": "operating_systems",
+    "question": "Qu'est-ce qu'un système d'exploitation ?",
+    "reference_answer": "C'est le logiciel de base qui gère les ressources matérielles et fournit des services permettant aux applications de fonctionner.",
+    "source": "https://www.ibm.com/think/topics/operating-systems",
+    "prediction": "Un système d'exploitation (OS) est un programme qui gère les ressources du computer, comme la mémoire, les périphériques, les fichiers, les ports, et les ressources du périphérique. Il permet aux utilisateurs d'exploiter les ressources du computer en tant que navigateur, programme, ou interface utilisateur. Il est essentiel pour le fonctionnement du computer, car il permet de gérer les ressources et d'organiser les tâches.",
+    "latency_seconds": 4.678,
+    "peak_gpu_memory_mb": 1166.51
+  },
+  {
+    "id": "Q14",
+    "category": "operating_systems",
+    "question": "Qu'est-ce qu'un processus informatique ?",
+    "reference_answer": "Un processus est une instance d'un programme en cours d'exécution, disposant notamment de ressources et d'un espace mémoire.",
+    "source": "https://man7.org/linux/man-pages/man5/proc.5.html",
+    "prediction": "Un **processus informatique** est une série de étapes ou actions que l’ordinateur ou un système informatique effectue pour accomplir une tâche ou répondre à une demande. Il peut inclure des tâches comme la gestion des données, la gestion du système, la communication entre les composants, la gestion des ressources, la gestion des fichiers, la gestion des logiciels, la gestion des ressources humaines, la gestion des ressources matérielles, la gestion des ressources logicielles, la gestion des ressources humaines, la gestion des ressources logicielles, la gestion des ressources humaines, la gestion des ressources logicielles, la gestion des ressources humaines, la gestion des ressources logici",
+    "latency_seconds": 7.354,
+    "peak_gpu_memory_mb": 1174.38
+  },
+  {
+    "id": "Q15",
+    "category": "operating_systems",
+    "question": "Quelle est la différence entre un programme et un processus ?",
+    "reference_answer": "Un programme est un ensemble d'instructions stockées, tandis qu'un processus est une instance de ce programme en cours d'exécution.",
+    "source": "https://man7.org/linux/man-pages/man2/fork.2.html",
+    "prediction": "La différence entre **un programme** et **un processus** est la suivante :\n\n### 1. **Un programme** :\n- Un programme est une **instruction** ou une **routine** qui décrit une **action** ou une **opération** à effectuer.\n- Il peut être **dans un logiciel** ou un **programme**.\n- Il est généralement **dans un programme** et **dans un logiciel**.\n- Il peut être **dans un programme** ou **dans un logiciel**.\n\n### 2. **Un processus** :\n- Un processus est une **opération** ou une **action** qui est **dans un logiciel**.\n- Il peut être **dans un logiciel** ou",
+    "latency_seconds": 10.356,
+    "peak_gpu_memory_mb": 1174.73
+  },
+  {
+    "id": "Q16",
+    "category": "operating_systems",
+    "question": "Qu'est-ce que la mémoire virtuelle ?",
+    "reference_answer": "La mémoire virtuelle fournit aux processus un espace d'adressage virtuel et permet au système d'exploitation de gérer la correspondance avec la mémoire physique.",
+    "source": "https://docs.kernel.org/mm/",
+    "prediction": "La mémoire virtuelle est une technique utilisée pour simuler une expérience immédiate et immersive, souvent dans le contexte de l'expérience d'immersion. Elle permet de créer un environnement virtuel où les utilisateurs peuvent se retrouver dans un monde réel, avec des éléments visuels, sonore et interactifs. Cette technique est utilisée dans divers domaines, tels que l'art, l'écriture, l'animation, l'ingénierie, l'education, l'industrie, et la science-fiction.",
+    "latency_seconds": 10.892,
+    "peak_gpu_memory_mb": 1168.14
+  },
+  {
+    "id": "Q17",
+    "category": "artificial_intelligence",
+    "question": "Qu'est-ce que le Machine Learning ?",
+    "reference_answer": "Le Machine Learning est une branche de l'intelligence artificielle qui permet à un système d'apprendre des modèles à partir de données afin de réaliser des prédictions ou des décisions.",
+    "source": "https://developers.google.com/machine-learning/intro-to-ml",
+    "prediction": "Le **Machine Learning** (ou **Machine Learning** en anglais) est un domaine de l'ingénierie et de l'information qui se concentre sur l'analyse et la prise de décision basée sur des données. Il permet de modéliser des données et d'ajuster des modèles pour qu'ils prennent des décisions ou des prédictions à partir de ces données.\n\n### Principes clés :\n- **Données** : les informations collectées et analysées.\n- **Modèles** : des algorithmes ou des structures de données (comme les réseaux de neurones, les arbres, les réseaux de fréquence, etc.).\n- **Prédictions** : des conclusions ou des actions basées",
+    "latency_seconds": 15.005,
+    "peak_gpu_memory_mb": 1174.14
+  },
+  {
+    "id": "Q18",
+    "category": "artificial_intelligence",
+    "question": "Qu'est-ce qu'un réseau de neurones artificiels ?",
+    "reference_answer": "C'est un modèle de calcul composé de couches de neurones artificiels interconnectés, qui apprend à représenter des relations dans les données.",
+    "source": "https://developers.google.com/machine-learning/crash-course",
+    "prediction": "Un **réseau de neurones artificiels (ANN)** est un modèle de programmation de données, inspiré par les **neurons humains**, qui sont des **organismes neuronaux** capables de **reconnaître des signaux** et d'**apprendre** à **reconnaître des motifs**. Ces modèles sont utilisés dans divers domaines, notamment la **machine learning**, la **réseaux de neurones**, la **réseaux de neurones artificiels**, et d'autres domaines comme la **sécurité**, la **diagnostic médical**, la **gestion des ressources**, etc.\n\n### Principes clés :\n- **Structure** : Un ANN est composé",
+    "latency_seconds": 15.007,
+    "peak_gpu_memory_mb": 1174.85
+  },
+  {
+    "id": "Q19",
+    "category": "artificial_intelligence",
+    "question": "Quelle est la différence entre l'entraînement et l'inférence d'un modèle d'intelligence artificielle ?",
+    "reference_answer": "L'entraînement consiste à ajuster les paramètres du modèle à partir de données. L'inférence consiste à utiliser le modèle entraîné pour produire une prédiction ou une réponse.",
+    "source": "https://developers.google.com/machine-learning/glossary",
+    "prediction": "La différence entre **l'entraînement** et **l'inférence** d'un modèle d'intelligence artificielle (MIA) réside dans leur objectif et leur fonctionnement.\n\n### 1. **L'entraînement** :\n- **Objectif** : L'entraînement est le processus par lequel un modèle est entraîné à apprendre des données existantes. Il consiste à :\n  - **Travailler sur des données** (ex. : images, textes, données en temps réel),\n  - **Apprendre des règles ou des modèles** pour prédire ou classer des résultats.\n- **Processus** : Il implique l'ajustement des",
+    "latency_seconds": 11.168,
+    "peak_gpu_memory_mb": 1176.61
+  },
+  {
+    "id": "Q20",
+    "category": "artificial_intelligence",
+    "question": "Qu'est-ce qu'un Large Language Model ou LLM ?",
+    "reference_answer": "Un LLM est un modèle de langage de grande taille, entraîné sur de vastes quantités de données textuelles pour comprendre et générer du langage.",
+    "source": "https://developers.google.com/machine-learning/glossary",
+    "prediction": "Un **Large Language Model (LLM)** est un type de modèle de langage de base, qui est conçu pour comprendre et produire des textes. Il est souvent utilisé dans des applications comme la rédaction de messages, la traduction, la génération de texte, la traduction entre langues, la génération de contenu, etc. LLMs sont basés sur des algorithmes de machine learning, qui permettent de modéliser des connaissances et des compétences linguistiques. Ils sont souvent intégrés dans des systèmes de langage ou d'IA pour aider à la communication.",
+    "latency_seconds": 6.091,
+    "peak_gpu_memory_mb": 1169.82
+  }
+]

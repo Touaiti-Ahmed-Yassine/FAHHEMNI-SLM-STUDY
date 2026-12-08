@@ -1,0 +1,10 @@
+transformers
+accelerate
+sentencepiece
+pandas
+numpy
+matplotlib
+psutil
+jupyter
+ipykernel
+nbformat

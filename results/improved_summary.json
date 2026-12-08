@@ -1,0 +1,9 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "experiment": "improved_prompt",
+  "total_questions": 20,
+  "average_latency_seconds": 7.183,
+  "average_peak_gpu_memory_mb": 1182.54,
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "cpu_ram_used_mb": 3066.92
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "Q01",
+    "category": "programming",
+    "question": "Qu'est-ce qu'une variable en programmation ?",
+    "reference_answer": "Une variable est un espace nommé permettant de stocker une valeur qu'un programme peut utiliser et éventuellement modifier.",
+    "source": "https://docs.python.org/3/tutorial/introduction.html",
+    "prediction": "Une variable est une variable de stockage dans un programme, qui permet d'assimiler des données à des valeurs. Elle permet d'exprimer une donnée dans un programme. Exemple : `num = 10` est une variable qui stocke le nombre 10.",
+    "latency_seconds": 3.536,
+    "peak_gpu_memory_mb": 1177.78
+  },
+  {
+    "id": "Q02",
+    "category": "programming",
+    "question": "Qu'est-ce qu'une fonction en programmation ?",
+    "reference_answer": "Une fonction est un bloc de code réutilisable qui réalise une tâche précise. Elle peut recevoir des paramètres et retourner un résultat.",
+    "source": "https://docs.python.org/3/tutorial/controlflow.html",
+    "prediction": "Une fonction en programmation est une partie d'un programme qui effectue une tâche spécifique. Elle peut être appelée \"méthode\" ou \"routine\". Par exemple, une fonction peut calculer la somme de deux nombres ou afficher une message. Elle permet de réutiliser des blocs de code et de réduire le code total du programme.",
+    "latency_seconds": 3.623,
+    "peak_gpu_memory_mb": 1179.66
+  },
+  {
+    "id": "Q03",
+    "category": "programming",
+    "question": "Quelle est la différence entre une boucle for et une boucle while en Python ?",
+    "reference_answer": "Une boucle for parcourt généralement une séquence ou un ensemble d'éléments. Une boucle while répète des instructions tant qu'une condition reste vraie.",
+    "source": "https://docs.python.org/3/tutorial/controlflow.html",
+    "prediction": "La différence entre une boucle `for` et une boucle `while` en Python est que :  \n- La boucle `for` itère sur une liste ou une séquence de valeurs, et utilise une variable de compteur.  \n- La boucle `while` continue jusqu'à un condition donnée, et utilise une variable de compteur.  \n\n**Exemple :**  \n```python\nfor i in range(5):\n    print(i)\n\nwhile True:\n    print(\"On est dans la boucle while\")\n    break\n```\n\nLa boucle `for` est utile pour itérer sur une liste, tandis que la boucle `while` est plus adaptée pour des conditions répétitives.",
+    "latency_seconds": 6.851,
+    "peak_gpu_memory_mb": 1192.64
+  },
+  {
+    "id": "Q04",
+    "category": "programming",
+    "question": "Quelle est la différence entre une liste et un tuple en Python ?",
+    "reference_answer": "Une liste est modifiable après sa création, tandis qu'un tuple est immuable : ses éléments ne peuvent pas être modifiés individuellement.",
+    "source": "https://docs.python.org/3/tutorial/datastructures.html",
+    "prediction": "La différence entre une liste et un tuple en Python est que :  \n- Une **liste** est un ensemble de **éléments séparés par des virgules** et peut être **modifiée** (ajouter, supprimer, modifier).  \n- Un **tuple** est un ensemble de **éléments connectés par des virgules** et **invariant** (ne peut être modifié).  \n\n**Exemple** :  \n```python\nliste = [1, 2, 3]  \ntuple = (1, 2, 3)\n```\n\nUn tuple ne peut pas être modifié, mais une liste peut.",
+    "latency_seconds": 6.112,
+    "peak_gpu_memory_mb": 1188.88
+  },
+  {
+    "id": "Q05",
+    "category": "databases",
+    "question": "Qu'est-ce qu'une base de données relationnelle ?",
+    "reference_answer": "C'est une base de données qui organise les informations dans des tables composées de lignes et de colonnes, avec des relations entre les tables.",
+    "source": "https://www.postgresql.org/docs/current/tutorial.html",
+    "prediction": "Une base de données relationnelle est un système de gestion de données structurée qui permet de stocker et de recuperer des informations en base de données. Elle utilise des tables (ou relations) pour organiser les données, et permet de chercher des informations en utilisant des indices (clés primaires et secondaires). Une base de données relationnelle est souvent utilisée pour les données structurées et les requêtes complexes.",
+    "latency_seconds": 3.997,
+    "peak_gpu_memory_mb": 1181.3
+  },
+  {
+    "id": "Q06",
+    "category": "databases",
+    "question": "À quoi sert une clé primaire dans une base de données ?",
+    "reference_answer": "Une clé primaire identifie de manière unique chaque ligne d'une table. Ses valeurs doivent être uniques et non nulles.",
+    "source": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "prediction": "Une clé primaire est une colonne unique qui permet de identifier une entité dans une base de données. Elle permet de retrouver une donnée spécifique en utilisant une seule valeur unique.",
+    "latency_seconds": 1.944,
+    "peak_gpu_memory_mb": 1177.1
+  },
+  {
+    "id": "Q07",
+    "category": "databases",
+    "question": "Qu'est-ce qu'une clé étrangère ?",
+    "reference_answer": "Une clé étrangère est une colonne ou un groupe de colonnes qui référence une clé d'une autre table et permet de maintenir l'intégrité référentielle.",
+    "source": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "prediction": "Une clé étrangère est une clé qui est utilisée dans un système ou un logiciel pour stocker des données ou des informations. Elle permet d'oublier une donnée dans un système ou un logiciel, en utilisant une clé unique pour chaque donnée. Une clé étrangère est souvent utilisée dans les systèmes de gestion de données ou d'information pour éviter les erreurs de stockage.",
+    "latency_seconds": 5.965,
+    "peak_gpu_memory_mb": 1183.17
+  },
+  {
+    "id": "Q08",
+    "category": "databases",
+    "question": "À quoi sert une jointure SQL JOIN ?",
+    "reference_answer": "Une jointure permet de combiner des lignes provenant de plusieurs tables en fonction d'une condition de correspondance entre leurs colonnes.",
+    "source": "https://www.postgresql.org/docs/current/tutorial.html",
+    "prediction": "Une **jointure SQL JOIN** sert à **mettre en correspondance des données entre deux ou plusieurs tables** pour **faire des recherches ou des calculs** en combinant les informations de différentes sources. Par exemple, si vous avez des données sur des clients et des produits, une jointure peut vous permettre de voir comment les clients achèvent sur des produits.",
+    "latency_seconds": 7.953,
+    "peak_gpu_memory_mb": 1180.01
+  },
+  {
+    "id": "Q09",
+    "category": "networks",
+    "question": "Qu'est-ce qu'une adresse IP ?",
+    "reference_answer": "Une adresse IP est une adresse numérique attribuée à une interface réseau pour identifier un équipement et permettre la communication sur un réseau utilisant le protocole IP.",
+    "source": "https://www.cloudflare.com/learning/network-layer/what-is-an-ip-address/",
+    "prediction": "Une adresse IP (Internet Protocol) est une représentation unique de l'adresse physique d'une machine dans le système informatique. Elle permet de déterminer la position de la machine sur le réseau Internet. Une adresse IP est composée de 4 octets, chacun représentant un chiffre de 0 à 255. Une adresse IP est utilisée pour la communication entre les machines du réseau.",
+    "latency_seconds": 8.16,
+    "peak_gpu_memory_mb": 1180.48
+  },
+  {
+    "id": "Q10",
+    "category": "networks",
+    "question": "Quel est le rôle du DNS ?",
+    "reference_answer": "Le DNS traduit les noms de domaine lisibles par les humains en informations réseau, notamment en adresses IP permettant de localiser les serveurs.",
+    "source": "https://www.icann.org/resources/pages/dns-2022-09-13-fr",
+    "prediction": "Le rôle du **DNS (Domaine de Noms et Systèmes)** est de **réguler les communications entre les ordinateurs et les serveurs**. Il permet de **récupérer des informations** (comme le nom d'utilisateur ou le mot de passe) et de **transmettre des données** entre les appareils. Il est essentiel pour la **connectivité internet** et la **sécurité** des systèmes.",
+    "latency_seconds": 9.356,
+    "peak_gpu_memory_mb": 1183.17
+  },
+  {
+    "id": "Q11",
+    "category": "networks",
+    "question": "Qu'est-ce que le protocole HTTP ?",
+    "reference_answer": "HTTP est un protocole de communication de la couche application qui permet aux clients et aux serveurs d'échanger des requêtes et des réponses sur le Web.",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+    "prediction": "Le protocole HTTP (Hypertext Transfer Protocol) est un protocole de communication entre les serveurs web et les clients (comme les navigateurs web). Il permet de transmettre des données entre un client et un serveur web, en utilisant des messages codés en base64 ou en hex. Il est essentiel pour la communication sécurisée et sécurisée des données sur les sites web.",
+    "latency_seconds": 6.54,
+    "peak_gpu_memory_mb": 1180.95
+  },
+  {
+    "id": "Q12",
+    "category": "networks",
+    "question": "Que signifie le code HTTP 404 ?",
+    "reference_answer": "Le code 404 Not Found indique que le serveur ne trouve pas la ressource demandée.",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404",
+    "prediction": "Le code HTTP 404 signifie que le serveur n'a pas trouvé le fichier ou l'URL spécifiée. Il est souvent utilisé pour indiquer que l'élément demandé n'existe pas dans le répertoire du site web.",
+    "latency_seconds": 4.394,
+    "peak_gpu_memory_mb": 1177.19
+  },
+  {
+    "id": "Q13",
+    "category": "operating_systems",
+    "question": "Qu'est-ce qu'un système d'exploitation ?",
+    "reference_answer": "C'est le logiciel de base qui gère les ressources matérielles et fournit des services permettant aux applications de fonctionner.",
+    "source": "https://www.ibm.com/think/topics/operating-systems",
+    "prediction": "Un système d'exploitation est un programme qui gère les ressources du computer, comme la mémoire, les périphériques et les ressources réseau, pour permettre aux utilisateurs d'exploiter le computer efficacement.",
+    "latency_seconds": 4.803,
+    "peak_gpu_memory_mb": 1176.61
+  },
+  {
+    "id": "Q14",
+    "category": "operating_systems",
+    "question": "Qu'est-ce qu'un processus informatique ?",
+    "reference_answer": "Un processus est une instance d'un programme en cours d'exécution, disposant notamment de ressources et d'un espace mémoire.",
+    "source": "https://man7.org/linux/man-pages/man5/proc.5.html",
+    "prediction": "Un processus informatique est une série de étapes ou actions que l’ordinateur ou un système informatique effectue pour accomplir une tâche. Il peut inclure des étapes comme la saisie d’informations, la traitement, la gestion des données, la transmission, et la gestion des ressources. Un exemple simple est la création d’un fichier ou la gestion d’un dossier.",
+    "latency_seconds": 7.839,
+    "peak_gpu_memory_mb": 1180.48
+  },
+  {
+    "id": "Q15",
+    "category": "operating_systems",
+    "question": "Quelle est la différence entre un programme et un processus ?",
+    "reference_answer": "Un programme est un ensemble d'instructions stockées, tandis qu'un processus est une instance de ce programme en cours d'exécution.",
+    "source": "https://man7.org/linux/man-pages/man2/fork.2.html",
+    "prediction": "La différence entre un programme et un processus est que :  \n- Un **programme** est une liste de instructions ou d’instructions spécifiques à un programme, qui détermine les étapes à suivre pour effectuer une tâche.  \n- Un **processus** est une suite d’étapes ou d’actions spécifiques à un programme, qui peut être exécuté en temps réel ou en temps fixe.  \n\nExemple :  \nUn programme pourrait être un script pour un logiciel, tandis que un **processus** pourrait être le traitement d’un fichier par le logiciel.",
+    "latency_seconds": 12.721,
+    "peak_gpu_memory_mb": 1188.22
+  },
+  {
+    "id": "Q16",
+    "category": "operating_systems",
+    "question": "Qu'est-ce que la mémoire virtuelle ?",
+    "reference_answer": "La mémoire virtuelle fournit aux processus un espace d'adressage virtuel et permet au système d'exploitation de gérer la correspondance avec la mémoire physique.",
+    "source": "https://docs.kernel.org/mm/",
+    "prediction": "La mémoire virtuelle est une technique permettant d'accumuler des informations et de les stocker dans un espace virtuel, souvent utilisé dans des applications comme les jeux, les simulations ou les outils d'ingénierie. Elle permet de réutiliser des données et d'accesser des informations en temps réel, facilitant la répétition et l'interaction.",
+    "latency_seconds": 8.36,
+    "peak_gpu_memory_mb": 1180.36
+  },
+  {
+    "id": "Q17",
+    "category": "artificial_intelligence",
+    "question": "Qu'est-ce que le Machine Learning ?",
+    "reference_answer": "Le Machine Learning est une branche de l'intelligence artificielle qui permet à un système d'apprendre des modèles à partir de données afin de réaliser des prédictions ou des décisions.",
+    "source": "https://developers.google.com/machine-learning/intro-to-ml",
+    "prediction": "Le Machine Learning est un domaine de l'informatique qui utilise des algorithmes et des données pour apprendre à des systèmes ou modèles, en particulier pour des tâches comme la classification, la régression, la réduction de dimension, et la prévision. Il permet aux systèmes de s'ajuster et d'optimiser des problèmes en utilisant des données historiques.",
+    "latency_seconds": 8.218,
+    "peak_gpu_memory_mb": 1180.36
+  },
+  {
+    "id": "Q18",
+    "category": "artificial_intelligence",
+    "question": "Qu'est-ce qu'un réseau de neurones artificiels ?",
+    "reference_answer": "C'est un modèle de calcul composé de couches de neurones artificiels interconnectés, qui apprend à représenter des relations dans les données.",
+    "source": "https://developers.google.com/machine-learning/crash-course",
+    "prediction": "Un réseau de neurones artificiels (ANN) est un modèle de programmation de données qui utilise des réseaux de neurones pour apprendre des règles ou des modèles complexes. Il permet de modéliser des comportements complexes, comme la classification ou la régression, en utilisant des données et des erreurs pour améliorer son performance. Un exemple simple est la régression linéaire, qui utilise des réseaux de neurones pour prédire des valeurs à partir d'autres.",
+    "latency_seconds": 10.211,
+    "peak_gpu_memory_mb": 1185.43
+  },
+  {
+    "id": "Q19",
+    "category": "artificial_intelligence",
+    "question": "Quelle est la différence entre l'entraînement et l'inférence d'un modèle d'intelligence artificielle ?",
+    "reference_answer": "L'entraînement consiste à ajuster les paramètres du modèle à partir de données. L'inférence consiste à utiliser le modèle entraîné pour produire une prédiction ou une réponse.",
+    "source": "https://developers.google.com/machine-learning/glossary",
+    "prediction": "La différence entre l'entraînement et l'inférence d'un modèle d'intelligence artificielle (MIA) réside dans leur objectif et leur méthode. L'entraînement consiste à apprendre à un modèle en utilisant des données provenant d'expériences historiques, en apprenant à modéliser des relations entre les inputs et les outputs. L'inférence, en revanche, implique de déduire des conclusions ou des prédictions basées sur des données et des modèles, en utilisant des algorithmes pour prédire des résultats futurs ou des comportements.",
+    "latency_seconds": 12.978,
+    "peak_gpu_memory_mb": 1192.16
+  },
+  {
+    "id": "Q20",
+    "category": "artificial_intelligence",
+    "question": "Qu'est-ce qu'un Large Language Model ou LLM ?",
+    "reference_answer": "Un LLM est un modèle de langage de grande taille, entraîné sur de vastes quantités de données textuelles pour comprendre et générer du langage.",
+    "source": "https://developers.google.com/machine-learning/glossary",
+    "prediction": "Un Large Language Model (LLM) est un modèle de langage de base, capable de comprendre et de produire des textes en langage naturel. Il est souvent utilisé pour des tâches comme la traduction, la génération de texte, la résumé, ou la réponse à des questions. Un exemple simple est que l’LLM peut répondre à une question comme \"Quel est le meilleur livre de la science ?\" en utilisant des connaissances scientifiques.",
+    "latency_seconds": 10.107,
+    "peak_gpu_memory_mb": 1184.76
+  }
+]

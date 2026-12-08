@@ -1,0 +1,113 @@
+﻿id,category,question,reference_answer,prediction,token_f1,rouge_l,manual_score_0_to_2,manual_comment
+Q01,programming,Qu'est-ce qu'une variable en programmation ?,Une variable est un espace nommé permettant de stocker une valeur qu'un programme peut utiliser et éventuellement modifier.,"Une **variable** en programmation est une **variable de stockage** qui permet d'**enregistrer des données** dans un **espace de données** ou un **espace de mémoire**. Elle permet de **stocker des informations** et d'**utiliser ces informations** dans d'autres étapes ou fonctions.
+
+Exemple :  
+Dans Python, une variable peut être définie comme `x = 5`, ce qui permet de stocker le nombre 5 dans une variable `x`. Une variable est donc un **objet** qui permet de stocker et d'accesser des données.",0.2424,0.202,2,
+Q02,programming,Qu'est-ce qu'une fonction en programmation ?,Une fonction est un bloc de code réutilisable qui réalise une tâche précise. Elle peut recevoir des paramètres et retourner un résultat.,"Une **fonction** en programmation est une **instruction ou une partie d'une programme** qui **répond à une demande ou une situation donnée**. Elle peut être appelée **""routine""** ou ""méthode"" et elle est souvent utilisée pour **réduire le code à un nombre réduit**.
+
+### Exemple de fonction :
+```python
+def addition(n1, n2):
+    return n1 + n2
+```
+
+### Caractéristiques :
+- Elle **prend des paramètres** (inputs).
+- Elle **retourne un résultat**.
+- Elle **s'applique à une situation donnée**.
+
+### Utilisation :
+Une fonction permet de **réduire le code** et d'**organiser les",0.2885,0.2115,1,
+Q03,programming,Quelle est la différence entre une boucle for et une boucle while en Python ?,Une boucle for parcourt généralement une séquence ou un ensemble d'éléments. Une boucle while répète des instructions tant qu'une condition reste vraie.,"La différence entre une boucle `for` et une boucle `while` en Python est la suivante :
+
+### 1. **Boucle `for`** :
+- **Utilisation** : Idem pour les listes, les collections, les itérables.
+- **Principe** : On itère sur une **chaîne de caractères** (ou une liste, un dictionnaire, etc.) et on **prend un élément à la fois**.
+- **Exemple** :
+  ```python
+  for i in range(5):
+      print(i)
+  ```
+
+### 2. **Boucle `while`** :
+- **Utilisation** : Idem pour les itérables.
+- **Principe** :",0.2198,0.1758,1,
+Q04,programming,Quelle est la différence entre une liste et un tuple en Python ?,"Une liste est modifiable après sa création, tandis qu'un tuple est immuable : ses éléments ne peuvent pas être modifiés individuellement.","En Python, une **liste** et un **tuple** sont des **types de données** différents, mais ils permettent de stocker des **éléments** d'ordre et d'ordre. Voici leur différence principale :
+
+### 1. **Structure**
+- **Liste** : Une liste est un **tableau** ou une **collection** d'éléments, et les éléments sont **ordnés**.
+- **Tuple** : Un tuple est une **collection** d'éléments, mais les éléments sont **inutiles** (i.e., **non modifiables**).
+
+### 2. **Modifiable**
+- **Liste** : Les éléments peuvent être **ajoutés**, **supprimés**, ou **modifi",0.2083,0.1875,1,
+Q05,databases,Qu'est-ce qu'une base de données relationnelle ?,"C'est une base de données qui organise les informations dans des tables composées de lignes et de colonnes, avec des relations entre les tables.","Une **base de données relationnelle** est une structure de données qui permet de stocker des données structurées et organisées, souvent en utilisant des tables (ou des tables de données) pour organiser les données. Chaque table représente une relation entre des données, et les données sont organisées par des clés (ou des indices) pour faciliter l'accessibilité et la recherche.
+
+### Exemples courants :
+- **Base de données de gestion de projet** : table pour les projets, table pour les parties, table pour les membres.
+- **Base de données de stock de données** : table pour les données historiques, table pour les données actuelles, etc.
+
+### Caractéristiques :
+- **Structure** : des tables avec des",0.2636,0.186,1,
+Q06,databases,À quoi sert une clé primaire dans une base de données ?,Une clé primaire identifie de manière unique chaque ligne d'une table. Ses valeurs doivent être uniques et non nulles.,"Une **clé primaire** est une **clé unique** qui identifie une **table** dans une **base de données**. Elle permet de **relier** une **entité** (ex. une personne, une entreprise, une facture) à une **relation** (ex. une relation entre une personne et une facture). Cela permet de **relier des données** dans une base de données, facilitant la **recherche** et l'**organisation** des données.",0.225,0.175,0,
+Q07,databases,Qu'est-ce qu'une clé étrangère ?,Une clé étrangère est une colonne ou un groupe de colonnes qui référence une clé d'une autre table et permet de maintenir l'intégrité référentielle.,Une **clé étrangère** est une **clé de base** utilisée pour **s'authentifier** ou **s'authentifier** dans un système ou un logiciel. Elle est généralement associée à un **nom de serveur** ou à un **nom d'utilisateur**. Cela permet de **connecter** un utilisateur ou un système à un serveur distant.,0.32,0.2933,0,
+Q08,databases,À quoi sert une jointure SQL JOIN ?,Une jointure permet de combiner des lignes provenant de plusieurs tables en fonction d'une condition de correspondance entre leurs colonnes.,"Une **jointure SQL JOIN** sert à **rapprocher des tableaux ou ensembles de données** pour **faire des relations entre des données**. Cela permet de **connecter des données** qui ont des **attributs communs** ou des **valeurs communes**.
+
+### Exemple concret :
+Si tu as deux tables :
+- `users` : contient des informations sur les utilisateurs (nom, email, date de naissance)
+- `orders` : contient des informations sur les commandes (numéro d'ordre, date, montant)
+
+Une **jointure** peut être utilisée pour :
+- Connexion entre les utilisateurs et les commandes (par exemple, si un utilisateur a plusieurs commandes)
+
+### Exemple",0.2202,0.1651,2,
+Q09,networks,Qu'est-ce qu'une adresse IP ?,Une adresse IP est une adresse numérique attribuée à une interface réseau pour identifier un équipement et permettre la communication sur un réseau utilisant le protocole IP.,"Une **adresse IP** (ou **adresse ip**) est une **cheminée** ou **système de numérotation** utilisé pour identifier une **machine ou un appareil** dans le réseau informatique. Elle permet de **connecter** une machine à un réseau, et permet de **récupérer** des informations sur la machine ou l'appareil.
+
+Une adresse IP est généralement **formatée** comme `192.168.1.1`, et elle est **unique** pour chaque machine dans le réseau. Elle est utilisée pour **connecter** une machine à un réseau, et pour **récupérer** des informations sur la machine ou l'appareil.",0.3304,0.2087,1,
+Q10,networks,Quel est le rôle du DNS ?,"Le DNS traduit les noms de domaine lisibles par les humains en informations réseau, notamment en adresses IP permettant de localiser les serveurs.",Le rôle du **DNS (Domain Name System)** est de **convertir les noms de domaine (comme `example.com`) en adresses IP (comme `192.0.2.1`)** pour permettre à Internet de se connecter à des ressources. Il permet également de **gérer les ressources de l'Internet** et de **protéger les ressources** contre les attaques.,0.3158,0.2895,2,
+Q11,networks,Qu'est-ce que le protocole HTTP ?,HTTP est un protocole de communication de la couche application qui permet aux clients et aux serveurs d'échanger des requêtes et des réponses sur le Web.,"Le protocole HTTP (Hypertext Transfer Protocol) est un protocole de communication entre les serveurs web et les clients (comme les navigateurs web). Il permet la transmission de données entre un serveur web et un client web, comme un navigateur ou un appareil mobile.
+
+### Principes clés :
+- **Protocole de base** : HTTP est un protocole de communication entre les serveurs web et les clients web.
+- **Récupération des données** : Les clients utilisent le protocole HTTP pour demander des données (ex. : une page web, une image, un fichier).
+- **Réservation des ressources** : Les serveurs web peuvent réservé des ressources (ex. : images, fich",0.2764,0.2114,1,Definition correcte mais reponse incomplete.
+Q12,networks,Que signifie le code HTTP 404 ?,Le code 404 Not Found indique que le serveur ne trouve pas la ressource demandée.,"Le code HTTP 404 (Non trouvé) signifie que le serveur a trouvé le chemin de la page demandée mais ne l'a pas trouvée. Cela peut être causé par plusieurs raisons :
+
+- Une erreur de configuration du serveur.
+- Une erreur de saisie du chemin de dire ou du nom de la page.
+- Une modification du fichier ou du dossier.
+- Une erreur de configuration du serveur.
+
+Si vous avez des problèmes avec le site web, vérifiez les fichiers et les configurations du serveur pour résoudre ce problème.",0.2,0.18,2,Signification du code HTTP 404 correctement expliquee.
+Q13,operating_systems,Qu'est-ce qu'un système d'exploitation ?,C'est le logiciel de base qui gère les ressources matérielles et fournit des services permettant aux applications de fonctionner.,"Un système d'exploitation (OS) est un programme qui gère les ressources du computer, comme la mémoire, les périphériques, les fichiers, les ports, et les ressources du périphérique. Il permet aux utilisateurs d'exploiter les ressources du computer en tant que navigateur, programme, ou interface utilisateur. Il est essentiel pour le fonctionnement du computer, car il permet de gérer les ressources et d'organiser les tâches.",0.2093,0.186,1,"Role general compris, explication imprecise."
+Q14,operating_systems,Qu'est-ce qu'un processus informatique ?,"Un processus est une instance d'un programme en cours d'exécution, disposant notamment de ressources et d'un espace mémoire.","Un **processus informatique** est une série de étapes ou actions que l’ordinateur ou un système informatique effectue pour accomplir une tâche ou répondre à une demande. Il peut inclure des tâches comme la gestion des données, la gestion du système, la communication entre les composants, la gestion des ressources, la gestion des fichiers, la gestion des logiciels, la gestion des ressources humaines, la gestion des ressources matérielles, la gestion des ressources logicielles, la gestion des ressources humaines, la gestion des ressources logicielles, la gestion des ressources humaines, la gestion des ressources logicielles, la gestion des ressources humaines, la gestion des ressources logici",0.1129,0.0968,0,Confusion entre processus informatique et suite d'actions.
+Q15,operating_systems,Quelle est la différence entre un programme et un processus ?,"Un programme est un ensemble d'instructions stockées, tandis qu'un processus est une instance de ce programme en cours d'exécution.","La différence entre **un programme** et **un processus** est la suivante :
+
+### 1. **Un programme** :
+- Un programme est une **instruction** ou une **routine** qui décrit une **action** ou une **opération** à effectuer.
+- Il peut être **dans un logiciel** ou un **programme**.
+- Il est généralement **dans un programme** et **dans un logiciel**.
+- Il peut être **dans un programme** ou **dans un logiciel**.
+
+### 2. **Un processus** :
+- Un processus est une **opération** ou une **action** qui est **dans un logiciel**.
+- Il peut être **dans un logiciel** ou",0.1714,0.1524,0,Difference entre programme et processus non comprise.
+Q16,operating_systems,Qu'est-ce que la mémoire virtuelle ?,La mémoire virtuelle fournit aux processus un espace d'adressage virtuel et permet au système d'exploitation de gérer la correspondance avec la mémoire physique.,"La mémoire virtuelle est une technique utilisée pour simuler une expérience immédiate et immersive, souvent dans le contexte de l'expérience d'immersion. Elle permet de créer un environnement virtuel où les utilisateurs peuvent se retrouver dans un monde réel, avec des éléments visuels, sonore et interactifs. Cette technique est utilisée dans divers domaines, tels que l'art, l'écriture, l'animation, l'ingénierie, l'education, l'industrie, et la science-fiction.",0.2268,0.1649,0,Confusion entre memoire virtuelle et realite virtuelle.
+Q17,artificial_intelligence,Qu'est-ce que le Machine Learning ?,Le Machine Learning est une branche de l'intelligence artificielle qui permet à un système d'apprendre des modèles à partir de données afin de réaliser des prédictions ou des décisions.,"Le **Machine Learning** (ou **Machine Learning** en anglais) est un domaine de l'ingénierie et de l'information qui se concentre sur l'analyse et la prise de décision basée sur des données. Il permet de modéliser des données et d'ajuster des modèles pour qu'ils prennent des décisions ou des prédictions à partir de ces données.
+
+### Principes clés :
+- **Données** : les informations collectées et analysées.
+- **Modèles** : des algorithmes ou des structures de données (comme les réseaux de neurones, les arbres, les réseaux de fréquence, etc.).
+- **Prédictions** : des conclusions ou des actions basées",0.3548,0.3065,1,Compréhension partielle du Machine Learning.
+Q18,artificial_intelligence,Qu'est-ce qu'un réseau de neurones artificiels ?,"C'est un modèle de calcul composé de couches de neurones artificiels interconnectés, qui apprend à représenter des relations dans les données.","Un **réseau de neurones artificiels (ANN)** est un modèle de programmation de données, inspiré par les **neurons humains**, qui sont des **organismes neuronaux** capables de **reconnaître des signaux** et d'**apprendre** à **reconnaître des motifs**. Ces modèles sont utilisés dans divers domaines, notamment la **machine learning**, la **réseaux de neurones**, la **réseaux de neurones artificiels**, et d'autres domaines comme la **sécurité**, la **diagnostic médical**, la **gestion des ressources**, etc.
+
+### Principes clés :
+- **Structure** : Un ANN est composé",0.303,0.1818,1,"Idee generale comprise, definition incomplete."
+Q19,artificial_intelligence,Quelle est la différence entre l'entraînement et l'inférence d'un modèle d'intelligence artificielle ?,L'entraînement consiste à ajuster les paramètres du modèle à partir de données. L'inférence consiste à utiliser le modèle entraîné pour produire une prédiction ou une réponse.,"La différence entre **l'entraînement** et **l'inférence** d'un modèle d'intelligence artificielle (MIA) réside dans leur objectif et leur fonctionnement.
+
+### 1. **L'entraînement** :
+- **Objectif** : L'entraînement est le processus par lequel un modèle est entraîné à apprendre des données existantes. Il consiste à :
+  - **Travailler sur des données** (ex. : images, textes, données en temps réel),
+  - **Apprendre des règles ou des modèles** pour prédire ou classer des résultats.
+- **Processus** : Il implique l'ajustement des",0.2745,0.1765,1,"Entrainement explique, inference incomplete."
+Q20,artificial_intelligence,Qu'est-ce qu'un Large Language Model ou LLM ?,"Un LLM est un modèle de langage de grande taille, entraîné sur de vastes quantités de données textuelles pour comprendre et générer du langage.","Un **Large Language Model (LLM)** est un type de modèle de langage de base, qui est conçu pour comprendre et produire des textes. Il est souvent utilisé dans des applications comme la rédaction de messages, la traduction, la génération de texte, la traduction entre langues, la génération de contenu, etc. LLMs sont basés sur des algorithmes de machine learning, qui permettent de modéliser des connaissances et des compétences linguistiques. Ils sont souvent intégrés dans des systèmes de langage ou d'IA pour aider à la communication.",0.2727,0.2364,2,Definition globalement correcte du LLM.

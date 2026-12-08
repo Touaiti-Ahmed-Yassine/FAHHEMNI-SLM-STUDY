@@ -1,0 +1,8 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "experiment": "baseline",
+  "total_questions": 20,
+  "average_token_f1": 0.2518,
+  "average_rouge_l": 0.1994,
+  "note": "Lexical similarity metrics, not factual accuracy."
+}

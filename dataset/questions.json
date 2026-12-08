@@ -1,0 +1,169 @@
+{
+  "project": "FAHHEMNI SLM Study",
+  "version": "1.0",
+  "language": "fr",
+  "domain": "computer_science",
+  "task": "question_answering",
+  "examples": [
+    {
+      "id": "Q01",
+      "category": "programming",
+      "difficulty": "easy",
+      "question": "Qu'est-ce qu'une variable en programmation ?",
+      "reference_answer": "Une variable est un espace nommé permettant de stocker une valeur qu'un programme peut utiliser et éventuellement modifier.",
+      "source": "https://docs.python.org/3/tutorial/introduction.html"
+    },
+    {
+      "id": "Q02",
+      "category": "programming",
+      "difficulty": "easy",
+      "question": "Qu'est-ce qu'une fonction en programmation ?",
+      "reference_answer": "Une fonction est un bloc de code réutilisable qui réalise une tâche précise. Elle peut recevoir des paramètres et retourner un résultat.",
+      "source": "https://docs.python.org/3/tutorial/controlflow.html"
+    },
+    {
+      "id": "Q03",
+      "category": "programming",
+      "difficulty": "easy",
+      "question": "Quelle est la différence entre une boucle for et une boucle while en Python ?",
+      "reference_answer": "Une boucle for parcourt généralement une séquence ou un ensemble d'éléments. Une boucle while répète des instructions tant qu'une condition reste vraie.",
+      "source": "https://docs.python.org/3/tutorial/controlflow.html"
+    },
+    {
+      "id": "Q04",
+      "category": "programming",
+      "difficulty": "medium",
+      "question": "Quelle est la différence entre une liste et un tuple en Python ?",
+      "reference_answer": "Une liste est modifiable après sa création, tandis qu'un tuple est immuable : ses éléments ne peuvent pas être modifiés individuellement.",
+      "source": "https://docs.python.org/3/tutorial/datastructures.html"
+    },
+    {
+      "id": "Q05",
+      "category": "databases",
+      "difficulty": "easy",
+      "question": "Qu'est-ce qu'une base de données relationnelle ?",
+      "reference_answer": "C'est une base de données qui organise les informations dans des tables composées de lignes et de colonnes, avec des relations entre les tables.",
+      "source": "https://www.postgresql.org/docs/current/tutorial.html"
+    },
+    {
+      "id": "Q06",
+      "category": "databases",
+      "difficulty": "easy",
+      "question": "À quoi sert une clé primaire dans une base de données ?",
+      "reference_answer": "Une clé primaire identifie de manière unique chaque ligne d'une table. Ses valeurs doivent être uniques et non nulles.",
+      "source": "https://www.postgresql.org/docs/current/ddl-constraints.html"
+    },
+    {
+      "id": "Q07",
+      "category": "databases",
+      "difficulty": "medium",
+      "question": "Qu'est-ce qu'une clé étrangère ?",
+      "reference_answer": "Une clé étrangère est une colonne ou un groupe de colonnes qui référence une clé d'une autre table et permet de maintenir l'intégrité référentielle.",
+      "source": "https://www.postgresql.org/docs/current/ddl-constraints.html"
+    },
+    {
+      "id": "Q08",
+      "category": "databases",
+      "difficulty": "medium",
+      "question": "À quoi sert une jointure SQL JOIN ?",
+      "reference_answer": "Une jointure permet de combiner des lignes provenant de plusieurs tables en fonction d'une condition de correspondance entre leurs colonnes.",
+      "source": "https://www.postgresql.org/docs/current/tutorial.html"
+    },
+    {
+      "id": "Q09",
+      "category": "networks",
+      "difficulty": "easy",
+      "question": "Qu'est-ce qu'une adresse IP ?",
+      "reference_answer": "Une adresse IP est une adresse numérique attribuée à une interface réseau pour identifier un équipement et permettre la communication sur un réseau utilisant le protocole IP.",
+      "source": "https://www.cloudflare.com/learning/network-layer/what-is-an-ip-address/"
+    },
+    {
+      "id": "Q10",
+      "category": "networks",
+      "difficulty": "easy",
+      "question": "Quel est le rôle du DNS ?",
+      "reference_answer": "Le DNS traduit les noms de domaine lisibles par les humains en informations réseau, notamment en adresses IP permettant de localiser les serveurs.",
+      "source": "https://www.icann.org/resources/pages/dns-2022-09-13-fr"
+    },
+    {
+      "id": "Q11",
+      "category": "networks",
+      "difficulty": "medium",
+      "question": "Qu'est-ce que le protocole HTTP ?",
+      "reference_answer": "HTTP est un protocole de communication de la couche application qui permet aux clients et aux serveurs d'échanger des requêtes et des réponses sur le Web.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
+    },
+    {
+      "id": "Q12",
+      "category": "networks",
+      "difficulty": "medium",
+      "question": "Que signifie le code HTTP 404 ?",
+      "reference_answer": "Le code 404 Not Found indique que le serveur ne trouve pas la ressource demandée.",
+      "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404"
+    },
+    {
+      "id": "Q13",
+      "category": "operating_systems",
+      "difficulty": "easy",
+      "question": "Qu'est-ce qu'un système d'exploitation ?",
+      "reference_answer": "C'est le logiciel de base qui gère les ressources matérielles et fournit des services permettant aux applications de fonctionner.",
+      "source": "https://www.ibm.com/think/topics/operating-systems"
+    },
+    {
+      "id": "Q14",
+      "category": "operating_systems",
+      "difficulty": "easy",
+      "question": "Qu'est-ce qu'un processus informatique ?",
+      "reference_answer": "Un processus est une instance d'un programme en cours d'exécution, disposant notamment de ressources et d'un espace mémoire.",
+      "source": "https://man7.org/linux/man-pages/man5/proc.5.html"
+    },
+    {
+      "id": "Q15",
+      "category": "operating_systems",
+      "difficulty": "medium",
+      "question": "Quelle est la différence entre un programme et un processus ?",
+      "reference_answer": "Un programme est un ensemble d'instructions stockées, tandis qu'un processus est une instance de ce programme en cours d'exécution.",
+      "source": "https://man7.org/linux/man-pages/man2/fork.2.html"
+    },
+    {
+      "id": "Q16",
+      "category": "operating_systems",
+      "difficulty": "hard",
+      "question": "Qu'est-ce que la mémoire virtuelle ?",
+      "reference_answer": "La mémoire virtuelle fournit aux processus un espace d'adressage virtuel et permet au système d'exploitation de gérer la correspondance avec la mémoire physique.",
+      "source": "https://docs.kernel.org/mm/"
+    },
+    {
+      "id": "Q17",
+      "category": "artificial_intelligence",
+      "difficulty": "easy",
+      "question": "Qu'est-ce que le Machine Learning ?",
+      "reference_answer": "Le Machine Learning est une branche de l'intelligence artificielle qui permet à un système d'apprendre des modèles à partir de données afin de réaliser des prédictions ou des décisions.",
+      "source": "https://developers.google.com/machine-learning/intro-to-ml"
+    },
+    {
+      "id": "Q18",
+      "category": "artificial_intelligence",
+      "difficulty": "easy",
+      "question": "Qu'est-ce qu'un réseau de neurones artificiels ?",
+      "reference_answer": "C'est un modèle de calcul composé de couches de neurones artificiels interconnectés, qui apprend à représenter des relations dans les données.",
+      "source": "https://developers.google.com/machine-learning/crash-course"
+    },
+    {
+      "id": "Q19",
+      "category": "artificial_intelligence",
+      "difficulty": "medium",
+      "question": "Quelle est la différence entre l'entraînement et l'inférence d'un modèle d'intelligence artificielle ?",
+      "reference_answer": "L'entraînement consiste à ajuster les paramètres du modèle à partir de données. L'inférence consiste à utiliser le modèle entraîné pour produire une prédiction ou une réponse.",
+      "source": "https://developers.google.com/machine-learning/glossary"
+    },
+    {
+      "id": "Q20",
+      "category": "artificial_intelligence",
+      "difficulty": "hard",
+      "question": "Qu'est-ce qu'un Large Language Model ou LLM ?",
+      "reference_answer": "Un LLM est un modèle de langage de grande taille, entraîné sur de vastes quantités de données textuelles pour comprendre et générer du langage.",
+      "source": "https://developers.google.com/machine-learning/glossary"
+    }
+  ]
+}
